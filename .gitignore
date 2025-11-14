@@ -1,0 +1,8 @@
+env
+db.sqlite3
+.idea
+catalog
+users
+requirements.txt
+payments
+manage.py
